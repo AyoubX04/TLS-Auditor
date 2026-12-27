@@ -1,0 +1,551 @@
+[
+    {
+        "website": "google.com",
+        "tls": {
+            "host": "google.com",
+            "port": 443,
+            "tls_version": "TLSv1.3",
+            "cipher": "TLS_AES_256_GCM_SHA384",
+            "certificate_verified": true,
+            "supported_versions": [
+                "TLSv1.2",
+                "TLSv1.3"
+            ],
+            "status": "Success",
+            "error": null
+        },
+        "certificate": {
+            "host": "google.com",
+            "subject": "CN=*.google.com",
+            "issuer": "CN=WR2,O=Google Trust Services,C=US",
+            "valid_from": "2026-11-30T08:34:09+00:00",
+            "valid_until": "2027-02-22T08:34:08+00:00",
+            "san": [
+                "*.google.com",
+                "*.admin.google.com",
+                "*.appengine.google.com",
+                "*.bdn.dev",
+                "*.origin-test.bdn.dev",
+                "*.cloud.google.com",
+                "*.crowdsource.google.com",
+                "*.datacompute.google.com",
+                "*.google.ca",
+                "*.google.cl",
+                "*.google.co.in",
+                "*.google.co.jp",
+                "*.google.co.uk",
+                "*.google.com.ar",
+                "*.google.com.au",
+                "*.google.com.br",
+                "*.google.com.co",
+                "*.google.com.mx",
+                "*.google.com.tr",
+                "*.google.com.vn",
+                "*.google.de",
+                "*.google.es",
+                "*.google.fr",
+                "*.google.hu",
+                "*.google.it",
+                "*.google.nl",
+                "*.google.pl",
+                "*.google.pt",
+                "*.gemini.cloud.google.com",
+                "*.gstatic.com",
+                "*.metric.gstatic.com",
+                "*.gvt1.com",
+                "*.gcpcdn.gvt1.com",
+                "*.gvt2.com",
+                "*.gcp.gvt2.com",
+                "*.url.google.com",
+                "*.youtube-nocookie.com",
+                "*.ytimg.com",
+                "ai.android",
+                "android.com",
+                "*.android.com",
+                "*.flash.android.com",
+                "g.co",
+                "*.g.co",
+                "goo.gl",
+                "www.goo.gl",
+                "google-analytics.com",
+                "*.google-analytics.com",
+                "google.com",
+                "googlecommerce.com",
+                "*.googlecommerce.com",
+                "urchin.com",
+                "*.urchin.com",
+                "youtu.be",
+                "youtube.com",
+                "*.youtube.com",
+                "music.youtube.com",
+                "*.music.youtube.com",
+                "youtubeeducation.com",
+                "*.youtubeeducation.com",
+                "youtubekids.com",
+                "*.youtubekids.com",
+                "yt.be",
+                "*.yt.be",
+                "android.clients.google.com",
+                "*.aistudio.google.com",
+                "*.labs.google.com"
+            ],
+            "serial_number": "E2201C38C0FF99F510EDE27DD0585F03",
+            "signature_algorithm": "sha256",
+            "public_key_type": "ECPublicKey",
+            "public_key_size": 256,
+            "status": "Success",
+            "error": null
+        },
+        "findings": [
+            {
+                "issue": "TLS Connection",
+                "severity": "Good",
+                "details": "The website accepted a TLS connection."
+            },
+            {
+                "issue": "TLS 1.3 Support",
+                "severity": "Good",
+                "details": "The server supports TLS 1.3."
+            },
+            {
+                "issue": "TLS 1.2 Support",
+                "severity": "Good",
+                "details": "The server supports TLS 1.2."
+            },
+            {
+                "issue": "Legacy TLS Protocols",
+                "severity": "Good",
+                "details": "TLS 1.0 and TLS 1.1 were not confirmed as supported."
+            },
+            {
+                "issue": "Certificate Verification",
+                "severity": "Good",
+                "details": "The certificate chain and hostname were verified."
+            },
+            {
+                "issue": "Certificate Expiration",
+                "severity": "Good",
+                "details": "The certificate has 62 days remaining."
+            },
+            {
+                "issue": "Subject Alternative Names",
+                "severity": "Good",
+                "details": "Certificate contains 67 DNS name(s)."
+            },
+            {
+                "issue": "Signature Algorithm",
+                "severity": "Good",
+                "details": "Certificate uses sha256."
+            },
+            {
+                "issue": "Public Key Size",
+                "severity": "Good",
+                "details": "ECC public key size is 256 bits."
+            }
+        ],
+        "score": 100,
+        "rating": "Excellent"
+    },
+    {
+        "website": "github.com",
+        "tls": {
+            "host": "github.com",
+            "port": 443,
+            "tls_version": "TLSv1.3",
+            "cipher": "TLS_AES_128_GCM_SHA256",
+            "certificate_verified": true,
+            "supported_versions": [
+                "TLSv1.2",
+                "TLSv1.3"
+            ],
+            "status": "Success",
+            "error": null
+        },
+        "certificate": {
+            "host": "github.com",
+            "subject": "CN=github.com",
+            "issuer": "CN=Sectigo Public Server Authentication CA DV E36,O=Sectigo Limited,C=GB",
+            "valid_from": "2026-10-30T00:00:00+00:00",
+            "valid_until": "2027-01-27T23:59:59+00:00",
+            "san": [
+                "github.com",
+                "www.github.com"
+            ],
+            "serial_number": "3E1D6026B4B0AEA279DCA2EFBBCED82B",
+            "signature_algorithm": "sha256",
+            "public_key_type": "ECPublicKey",
+            "public_key_size": 256,
+            "status": "Success",
+            "error": null
+        },
+        "findings": [
+            {
+                "issue": "TLS Connection",
+                "severity": "Good",
+                "details": "The website accepted a TLS connection."
+            },
+            {
+                "issue": "TLS 1.3 Support",
+                "severity": "Good",
+                "details": "The server supports TLS 1.3."
+            },
+            {
+                "issue": "TLS 1.2 Support",
+                "severity": "Good",
+                "details": "The server supports TLS 1.2."
+            },
+            {
+                "issue": "Legacy TLS Protocols",
+                "severity": "Good",
+                "details": "TLS 1.0 and TLS 1.1 were not confirmed as supported."
+            },
+            {
+                "issue": "Certificate Verification",
+                "severity": "Good",
+                "details": "The certificate chain and hostname were verified."
+            },
+            {
+                "issue": "Certificate Expiration",
+                "severity": "Good",
+                "details": "The certificate has 37 days remaining."
+            },
+            {
+                "issue": "Subject Alternative Names",
+                "severity": "Good",
+                "details": "Certificate contains 2 DNS name(s)."
+            },
+            {
+                "issue": "Signature Algorithm",
+                "severity": "Good",
+                "details": "Certificate uses sha256."
+            },
+            {
+                "issue": "Public Key Size",
+                "severity": "Good",
+                "details": "ECC public key size is 256 bits."
+            }
+        ],
+        "score": 100,
+        "rating": "Excellent"
+    },
+    {
+        "website": "python.org",
+        "tls": {
+            "host": "python.org",
+            "port": 443,
+            "tls_version": "TLSv1.3",
+            "cipher": "TLS_AES_128_GCM_SHA256",
+            "certificate_verified": true,
+            "supported_versions": [
+                "TLSv1.2",
+                "TLSv1.3"
+            ],
+            "status": "Success",
+            "error": null
+        },
+        "certificate": {
+            "host": "python.org",
+            "subject": "CN=www.python.org",
+            "issuer": "CN=GlobalSign Atlas R3 DV TLS CA 2025 Q4,O=GlobalSign nv-sa,C=BE",
+            "valid_from": "2026-01-13T13:03:46+00:00",
+            "valid_until": "2027-02-14T13:03:45+00:00",
+            "san": [
+                "www.python.org",
+                "*.python.org",
+                "python.org"
+            ],
+            "serial_number": "1FC68FD084537B393B8D6C708974969",
+            "signature_algorithm": "sha256",
+            "public_key_type": "RSAPublicKey",
+            "public_key_size": 2048,
+            "status": "Success",
+            "error": null
+        },
+        "findings": [
+            {
+                "issue": "TLS Connection",
+                "severity": "Good",
+                "details": "The website accepted a TLS connection."
+            },
+            {
+                "issue": "TLS 1.3 Support",
+                "severity": "Good",
+                "details": "The server supports TLS 1.3."
+            },
+            {
+                "issue": "TLS 1.2 Support",
+                "severity": "Good",
+                "details": "The server supports TLS 1.2."
+            },
+            {
+                "issue": "Legacy TLS Protocols",
+                "severity": "Good",
+                "details": "TLS 1.0 and TLS 1.1 were not confirmed as supported."
+            },
+            {
+                "issue": "Certificate Verification",
+                "severity": "Good",
+                "details": "The certificate chain and hostname were verified."
+            },
+            {
+                "issue": "Certificate Expiration",
+                "severity": "Good",
+                "details": "The certificate has 55 days remaining."
+            },
+            {
+                "issue": "Subject Alternative Names",
+                "severity": "Good",
+                "details": "Certificate contains 3 DNS name(s)."
+            },
+            {
+                "issue": "Signature Algorithm",
+                "severity": "Good",
+                "details": "Certificate uses sha256."
+            },
+            {
+                "issue": "Public Key Size",
+                "severity": "Good",
+                "details": "RSA public key size is 2048 bits."
+            }
+        ],
+        "score": 100,
+        "rating": "Excellent"
+    },
+    {
+        "website": "microsoft.com",
+        "tls": {
+            "host": "microsoft.com",
+            "port": 443,
+            "tls_version": "TLSv1.3",
+            "cipher": "TLS_AES_256_GCM_SHA384",
+            "certificate_verified": true,
+            "supported_versions": [
+                "TLSv1.2",
+                "TLSv1.3"
+            ],
+            "status": "Success",
+            "error": null
+        },
+        "certificate": {
+            "host": "microsoft.com",
+            "subject": "CN=microsoft.com,O=Microsoft Corporation,L=Redmond,ST=WA,C=US",
+            "issuer": "CN=Microsoft TLS G2 RSA CA OCSP 10,O=Microsoft Corporation,C=US",
+            "valid_from": "2026-12-07T10:37:14+00:00",
+            "valid_until": "2027-03-17T09:37:14+00:00",
+            "san": [
+                "microsoft.com",
+                "s.microsoft.com",
+                "ga.microsoft.com",
+                "aep.microsoft.com",
+                "aer.microsoft.com",
+                "grv.microsoft.com",
+                "hup.microsoft.com",
+                "mac.microsoft.com",
+                "mkb.microsoft.com",
+                "pme.microsoft.com",
+                "pmi.microsoft.com",
+                "rss.microsoft.com",
+                "sar.microsoft.com",
+                "tco.microsoft.com",
+                "fuse.microsoft.com",
+                "ieak.microsoft.com",
+                "mac2.microsoft.com",
+                "mcsp.microsoft.com",
+                "open.microsoft.com",
+                "shop.microsoft.com",
+                "spur.microsoft.com",
+                "itpro.microsoft.com",
+                "mango.microsoft.com",
+                "music.microsoft.com",
+                "pymes.microsoft.com",
+                "store.microsoft.com",
+                "aether.microsoft.com",
+                "alerts.microsoft.com",
+                "design.microsoft.com",
+                "garage.microsoft.com",
+                "gigjam.microsoft.com",
+                "msctec.microsoft.com",
+                "online.microsoft.com",
+                "stream.microsoft.com",
+                "afflink.microsoft.com",
+                "connect.microsoft.com",
+                "develop.microsoft.com",
+                "domains.microsoft.com",
+                "example.microsoft.com",
+                "madeira.microsoft.com",
+                "msdnisv.microsoft.com",
+                "mspress.microsoft.com",
+                "www.aep.microsoft.com",
+                "www.aer.microsoft.com",
+                "wwwbeta.microsoft.com",
+                "business.microsoft.com",
+                "empresas.microsoft.com",
+                "learning.microsoft.com",
+                "msdnwiki.microsoft.com",
+                "openness.microsoft.com",
+                "pinpoint.microsoft.com",
+                "snackbox.microsoft.com",
+                "sponsors.microsoft.com",
+                "stationq.microsoft.com",
+                "aistories.microsoft.com",
+                "community.microsoft.com",
+                "crawlmsdn.microsoft.com",
+                "iotschool.microsoft.com",
+                "messenger.microsoft.com",
+                "backoffice.microsoft.com",
+                "enterprise.microsoft.com",
+                "iotcentral.microsoft.com",
+                "pinunblock.microsoft.com",
+                "reroute443.microsoft.com",
+                "communities.microsoft.com",
+                "explore-smb.microsoft.com",
+                "expressions.microsoft.com",
+                "ondernemers.microsoft.com",
+                "techacademy.microsoft.com",
+                "terraserver.microsoft.com",
+                "communities2.microsoft.com",
+                "connectevent.microsoft.com",
+                "dataplatform.microsoft.com",
+                "entrepreneur.microsoft.com",
+                "hxd.research.microsoft.com",
+                "mspartnerira.microsoft.com",
+                "mydatahealth.microsoft.com",
+                "oemcommunity.microsoft.com",
+                "real-stories.microsoft.com",
+                "futuredecoded.microsoft.com",
+                "upgradecenter.microsoft.com",
+                "learnanalytics.microsoft.com",
+                "onlinelearning.microsoft.com",
+                "businesscentral.microsoft.com",
+                "cloud-immersion.microsoft.com",
+                "studentpartners.microsoft.com",
+                "analyticspartner.microsoft.com",
+                "businessplatform.microsoft.com",
+                "explore-security.microsoft.com",
+                "kleinunternehmen.microsoft.com",
+                "partnercommunity.microsoft.com",
+                "explore-marketing.microsoft.com",
+                "innovationcontest.microsoft.com",
+                "partnerincentives.microsoft.com",
+                "phoenixcataloguat.microsoft.com",
+                "szkolyprzyszlosci.microsoft.com",
+                "www.powerautomate.microsoft.com",
+                "successionplanning.microsoft.com",
+                "lumiaconversationsuk.microsoft.com",
+                "successionplanninguat.microsoft.com",
+                "businessmobilitycenter.microsoft.com",
+                "skypeandteams.fasttrack.microsoft.com",
+                "www.microsoftdlapartnerow.microsoft.com",
+                "commercialappcertification.microsoft.com",
+                "www.skypeandteams.fasttrack.microsoft.com",
+                "ceoconnections.event.microsoft.com",
+                "cashback.microsoft.com",
+                "www.cashback.microsoft.com",
+                "visio.microsoft.com",
+                "insidemsr.microsoft.com",
+                "developervelocityassessment.com",
+                "www.developervelocityassessment.com",
+                "gears5.com",
+                "www.gears5.com",
+                "www.gearstactics.com",
+                "gearstactics.com",
+                "m12.microsoft.com",
+                "seeingai.com",
+                "yourchoice.microsoft.com",
+                "mvtd.events.microsoft.com",
+                "imagine.microsoft.com",
+                "microsoft.com.au",
+                "www.microsoft.com.au",
+                "dynamics.microsoft.com",
+                "powerplatform.microsoft.com",
+                "powerapps.microsoft.com",
+                "powerautomate.microsoft.com",
+                "powervirtualagents.microsoft.com",
+                "powerpages.microsoft.com",
+                "test.ideas.fabric.microsoft.com",
+                "sds.microsoft.com",
+                "ppe.sds.microsoft.com",
+                "www.microsoft365copilot.com",
+                "techinnovatorsspotlight.com",
+                "www.techinnovatorsspotlight.com",
+                "copilot.ai",
+                "getlicensingready.com",
+                "www.getlicensingready.com",
+                "jpn.delve.office.com",
+                "aus.delve.office.com",
+                "ind.delve.office.com",
+                "kor.delve.office.com",
+                "cobra.me.microsoft.com",
+                "www.businesscentral.com",
+                "businesscentral.com",
+                "msaidatastudio.officeppe.net",
+                "ideas.fabric.microsoft.com",
+                "www.cpt.link",
+                "cpt.link",
+                "yarp.dot.net",
+                "microsoftstream.com",
+                "www.microsoftstream.com",
+                "web.microsoftstream.com",
+                "discover.copilot.ai",
+                "discover.copilot.com",
+                "researchforum.microsoft.com",
+                "cdn.techcommunity.microsoft.com"
+            ],
+            "serial_number": "49018A1E6F84EF911BE4FA729E0000018A1E6F",
+            "signature_algorithm": "sha384",
+            "public_key_type": "RSAPublicKey",
+            "public_key_size": 2048,
+            "status": "Success",
+            "error": null
+        },
+        "findings": [
+            {
+                "issue": "TLS Connection",
+                "severity": "Good",
+                "details": "The website accepted a TLS connection."
+            },
+            {
+                "issue": "TLS 1.3 Support",
+                "severity": "Good",
+                "details": "The server supports TLS 1.3."
+            },
+            {
+                "issue": "TLS 1.2 Support",
+                "severity": "Good",
+                "details": "The server supports TLS 1.2."
+            },
+            {
+                "issue": "Legacy TLS Protocols",
+                "severity": "Good",
+                "details": "TLS 1.0 and TLS 1.1 were not confirmed as supported."
+            },
+            {
+                "issue": "Certificate Verification",
+                "severity": "Good",
+                "details": "The certificate chain and hostname were verified."
+            },
+            {
+                "issue": "Certificate Expiration",
+                "severity": "Good",
+                "details": "The certificate has 86 days remaining."
+            },
+            {
+                "issue": "Subject Alternative Names",
+                "severity": "Good",
+                "details": "Certificate contains 157 DNS name(s)."
+            },
+            {
+                "issue": "Signature Algorithm",
+                "severity": "Good",
+                "details": "Certificate uses sha384."
+            },
+            {
+                "issue": "Public Key Size",
+                "severity": "Good",
+                "details": "RSA public key size is 2048 bits."
+            }
+        ],
+        "score": 100,
+        "rating": "Excellent"
+    }
+]

@@ -1,0 +1,119 @@
+TLS SECURITY AUDIT REPORT
+==================================================
+Date: 2026-12-20T14:58:20.427245+00:00
+
+==================================================
+WEBSITE: google.com
+==================================================
+TLS Version: TLSv1.3
+Cipher: TLS_AES_256_GCM_SHA384
+Certificate Verified: True
+
+SECURITY FINDINGS
+
+Issue: TLS Version
+Severity: Good
+Details: TLS 1.3 is being used.
+
+Issue: Certificate Verification
+Severity: Good
+Details: Certificate verification succeeded.
+
+Issue: Certificate Expiration
+Severity: Good
+Details: Certificate is valid for 63 more days.
+
+Issue: Domain Coverage
+Severity: Good
+Details: Certificate contains 67 DNS names.
+
+Issue: Signature Algorithm
+Severity: Good
+Details: Certificate uses sha256, a modern hash algorithm.
+
+==================================================
+WEBSITE: github.com
+==================================================
+TLS Version: TLSv1.3
+Cipher: TLS_AES_128_GCM_SHA256
+Certificate Verified: True
+
+SECURITY FINDINGS
+
+Issue: TLS Version
+Severity: Good
+Details: TLS 1.3 is being used.
+
+Issue: Certificate Verification
+Severity: Good
+Details: Certificate verification succeeded.
+
+Issue: Certificate Expiration
+Severity: Good
+Details: Certificate is valid for 38 more days.
+
+Issue: Domain Coverage
+Severity: Good
+Details: Certificate contains 2 DNS names.
+
+Issue: Signature Algorithm
+Severity: Good
+Details: Certificate uses sha256, a modern hash algorithm.
+
+==================================================
+WEBSITE: python.org
+==================================================
+TLS Version: TLSv1.3
+Cipher: TLS_AES_128_GCM_SHA256
+Certificate Verified: True
+
+SECURITY FINDINGS
+
+Issue: TLS Version
+Severity: Good
+Details: TLS 1.3 is being used.
+
+Issue: Certificate Verification
+Severity: Good
+Details: Certificate verification succeeded.
+
+Issue: Certificate Expiration
+Severity: Good
+Details: Certificate is valid for 55 more days.
+
+Issue: Domain Coverage
+Severity: Good
+Details: Certificate contains 3 DNS names.
+
+Issue: Signature Algorithm
+Severity: Good
+Details: Certificate uses sha256, a modern hash algorithm.
+
+==================================================
+WEBSITE: microsoft.com
+==================================================
+TLS Version: TLSv1.3
+Cipher: TLS_AES_256_GCM_SHA384
+Certificate Verified: True
+
+SECURITY FINDINGS
+
+Issue: TLS Version
+Severity: Good
+Details: TLS 1.3 is being used.
+
+Issue: Certificate Verification
+Severity: Good
+Details: Certificate verification succeeded.
+
+Issue: Certificate Expiration
+Severity: Good
+Details: Certificate is valid for 86 more days.
+
+Issue: Domain Coverage
+Severity: Good
+Details: Certificate contains 157 DNS names.
+
+Issue: Signature Algorithm
+Severity: Good
+Details: Certificate uses sha384, a modern hash algorithm.
